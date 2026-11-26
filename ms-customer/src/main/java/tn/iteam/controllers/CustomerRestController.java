@@ -4,8 +4,10 @@ package tn.iteam.controllers;
 import jakarta.ws.rs.PathParam;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.core.env.Environment;
 import org.springframework.web.bind.annotation.*;
+import tn.iteam.config.CustomerContactInfo;
 import tn.iteam.dto.CustomerDto;
 import tn.iteam.entities.Customers;
 import tn.iteam.services.CustomerService;
@@ -19,6 +21,11 @@ public class CustomerRestController {
     private final CustomerService customerService;
     @Autowired
     private Environment environment;
+
+    @Autowired
+    private CustomerContactInfo customerContactInfo;
+
+
     @GetMapping("/customers")
     public List<Customers> getAllCustomers() {
         return customerService.getAllCustomers();
@@ -45,4 +52,26 @@ public class CustomerRestController {
         customerService.saveCustomer(customerDto);
 
     }
+
+    //creer un variable locale et injecter directement la valeur de .yaml
+    @Value("${build.version}")
+    private String buildVersion;
+
+    @GetMapping("/build-version")
+    public String getBuildVersion(){
+        return buildVersion;
+    }
+
+    @GetMapping("/app-message")
+    public String getAppMessage(){
+        return environment.getProperty("APP_MESSAGE");
+    }
+
+    @GetMapping("/contact-info")
+    public CustomerContactInfo getContactInfo(){
+        return customerContactInfo;
+    }
+
+
+
 }

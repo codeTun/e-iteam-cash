@@ -8,6 +8,7 @@
         <outputRelativeToContentRoot value="true" />
         <module name="ms-discovery" />
         <module name="ms-gateway" />
+        <module name="ms-config" />
       </profile>
       <profile name="Annotation profile for ms-customer" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
@@ -25,6 +26,7 @@
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="ms-account" options="-parameters" />
+      <module name="ms-config" options="-parameters" />
       <module name="ms-customer" options="-parameters" />
       <module name="ms-discovery" options="-parameters" />
       <module name="ms-gateway" options="-parameters" />
