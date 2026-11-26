@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="/Account (snapshot).java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/Account (snapshot).java" />
+              <option name="originalContent" value="****Account***&#10;        package tn.iteam.entities;&#10;&#10;import jakarta.persistence.Entity;&#10;import jakarta.persistence.Id;&#10;import jakarta.persistence.Transient;&#10;import lombok.*;&#10;import tn.iteam.enums.AccountType;&#10;import tn.iteam.models.Customer;&#10;import java.time.LocalDate;&#10;&#10;@Entity&#10;@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder&#10;public class Account {&#10;    @Id&#10;    private String accountId; // on va generer nous mm le numero de compte&#10;    private double balance;&#10;    private LocalDate createdAt;&#10;    private String currency;&#10;    private AccountType type;&#10;    @Transient&#10;    private Customer customer;&#10;    private Long customerId;&#10;}&#10; &#10; " />
+              <option name="updatedContent" value="package tn.iteam.entities;&#10;&#10;import jakarta.persistence.Entity;&#10;import jakarta.persistence.Id;&#10;import jakarta.persistence.Transient;&#10;import lombok.*;&#10;import tn.iteam.enums.AccountType;&#10;import tn.iteam.models.Customer;&#10;import java.time.LocalDate;&#10;&#10;@Entity&#10;@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder&#10;public class Account {&#10;    @Id&#10;    private String accountId; // on va generer nous mm le numero de compte&#10;    private double balance;&#10;    private LocalDate createdAt;&#10;    private String currency;&#10;    private AccountType type;&#10;    @Transient&#10;    private Customer customer;&#10;    private Long customerId;&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

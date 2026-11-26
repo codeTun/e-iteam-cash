@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: "ms-discovery"
+server:
+    port: 8761
+# Don't register me in discovery and fetch me in register server
+eureka:
+    client:
+        register-with-eureka: false
+        fetch-registry: false
