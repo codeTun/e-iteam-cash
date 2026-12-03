@@ -1,47 +1,39 @@
 spring:
   application:
-    name: ms-customer
-  # Database Description
+    name: "ms-customer"
   datasource:
-    url: jdbc:h2:mem:customerdb
-  jpa:
-    show-sql: true
+    url: "jdbc:h2:mem:customerdb"
+    username: sa
+    password:
   h2:
     console:
       enabled: true
+  jpa:
+    show-sql: true
   cloud:
+    config:
+      enabled: true
     discovery:
       enabled: true
-    config:
-      enabled: false
   config:
-    import:
-      - "application-test.yml"
-      - "application-qa.yml"
-      - "application-prod.yml"
-
+    import: optional:configserver:http://localhost:9999
   profiles:
-    active: prod
-
+    active: "prod"
 server:
   port: 8000
-
 eureka:
   client:
     service-url:
-      defaultZone: http://localhost:8761/eureka
+      defaultZone: "http://localhost:8761/eureka/"
   instance:
     prefer-ip-address: true
-
 build:
-  version: 1.0.2
-
+  version: "1.0.2"
 customers:
-  message: Welcome to DigitBank - Customers related local APIs
+  message: "Welcome to DigitBank - Customers related local APIs"
   contactDetails:
-    name: Elazheri Iheb
-    email: iheblazhary@gmail.com
+    name: "Hassen Lazrag - Dev Inginneer 2026"
+    email: "hassen.lazrag@gmail.com"
   onCallSupport:
-    - "+216 55 555 555"
-    - "+216 55 555 556"
-
+    - 216 21 123 123
+    - 216 53 145 145

@@ -1,16 +1,10 @@
 build:
   version: 1.0
-
 customers:
-  message: Welcome to DigitBank - Customers Prod APIs
+  message: Welcome to DigitBank - Customers EXTERNAL HOST Prod APIs
   contactDetails:
     name: Prod Elazheri Iheb
     email: prod.iheb@gmail.com
   onCallSupport:
     - "+216 55 555 998"
     - "+216 55 555 999"
-
-spring:
-  config:
-    activate:
-      on-profile: prod

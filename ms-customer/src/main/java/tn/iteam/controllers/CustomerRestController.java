@@ -16,7 +16,9 @@ import java.util.List;
 
 @RestController
 @RequiredArgsConstructor
+@RequestMapping("/cutomers")
 public class CustomerRestController {
+
     // Faire appel a la couche service
     private final CustomerService customerService;
     @Autowired
@@ -26,12 +28,12 @@ public class CustomerRestController {
     private CustomerContactInfo customerContactInfo;
 
 
-    @GetMapping("/customers")
+    @GetMapping()
     public List<Customers> getAllCustomers() {
         return customerService.getAllCustomers();
     }
 
-    @GetMapping("/customers/{id}")
+    @GetMapping("/{id}")
     public CustomerDto getCustomerById(@PathVariable(name="id") Long id) {
         CustomerDto customer = customerService.getCustomerById(id);
         String port = environment.getProperty("server.port");
@@ -40,14 +42,14 @@ public class CustomerRestController {
     }
 
 
-    @GetMapping("/customers/fetch")
+    @GetMapping("/fetch")
     public CustomerDto getCustmerByMobile(@PathParam(value="mobileNumber") String mobileNumber) {
 
         return customerService.getCustmerByMobile(mobileNumber);
     }
 
 
-    @PostMapping("/customers")
+    @PostMapping()
     public void saveCustomer(@RequestBody CustomerDto customerDto) {
         customerService.saveCustomer(customerDto);
 

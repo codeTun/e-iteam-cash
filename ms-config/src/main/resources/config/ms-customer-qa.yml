@@ -1,16 +1,10 @@
 build:
-  version: 3.0.0
-
+  version: 2.0
 customers:
-  message: Welcome to DigitBank - Customers QA APIs
+  message: Welcome to DigitBank - Customers EXTERNAL HOST QA APIs
   contactDetails:
     name: QA Elazheri Iheb
     email: qa@gmail.com
   onCallSupport:
     - "+216 55 555 520"
     - "+216 55 555 521"
-
-spring:
-  config:
-    activate:
-      on-profile: qa

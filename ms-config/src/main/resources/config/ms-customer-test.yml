@@ -1,0 +1,10 @@
+build:
+  version: 3.0
+customers:
+  message: Welcome to DigitBank - Customers EXTERNAL HOST Test APIs
+  contactDetails:
+    name: Test Elazheri Iheb
+    email: test@gmail.com
+  onCallSupport:
+    - "+216 55 555 500"
+    - "+216 55 555 501"

@@ -1,0 +1,11 @@
+build:
+  version: 4.0
+customers:
+  message: Welcome to DigitBank - Customers related EXTERNAL HOST APIs
+  contactDetails:
+    name: Elazheri Iheb
+    email: iheblazhary@gmail.com
+  onCallSupport:
+    - "+216 55 555 555"
+    - "+216 55 555 556"
+
